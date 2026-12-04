@@ -601,6 +601,7 @@
 | [0988-smallest-string-starting-from-leaf](https://github.com/Mahesharunaladi/Java/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Mahesharunaladi/Java/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1202-smallest-string-with-swaps](https://github.com/Mahesharunaladi/Java/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mahesharunaladi/Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Mahesharunaladi/Java/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Mahesharunaladi/Java/tree/master/1267-count-servers-that-communicate) |
 | [1306-jump-game-iii](https://github.com/Mahesharunaladi/Java/tree/master/1306-jump-game-iii) |
@@ -620,6 +621,7 @@
 | [0463-island-perimeter](https://github.com/Mahesharunaladi/Java/tree/master/0463-island-perimeter) |
 | [1096-brace-expansion-ii](https://github.com/Mahesharunaladi/Java/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Mahesharunaladi/Java/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mahesharunaladi/Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Mahesharunaladi/Java/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Mahesharunaladi/Java/tree/master/1267-count-servers-that-communicate) |
 | [1306-jump-game-iii](https://github.com/Mahesharunaladi/Java/tree/master/1306-jump-game-iii) |
@@ -929,6 +931,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mahesharunaladi/Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Mahesharunaladi/Java/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1615-maximal-network-rank](https://github.com/Mahesharunaladi/Java/tree/master/1615-maximal-network-rank) |
 | [2076-process-restricted-friend-requests](https://github.com/Mahesharunaladi/Java/tree/master/2076-process-restricted-friend-requests) |
@@ -1097,6 +1100,7 @@
 ## Topological Sort
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mahesharunaladi/Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/Mahesharunaladi/Java/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 | [3620-network-recovery-pathways](https://github.com/Mahesharunaladi/Java/tree/master/3620-network-recovery-pathways) |
 ## Kosaraju's Algorithm
@@ -1132,4 +1136,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Mahesharunaladi/Java/tree/master/1201-ugly-number-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mahesharunaladi/Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
