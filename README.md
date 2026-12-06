@@ -338,6 +338,7 @@
 | [1882-process-tasks-using-servers](https://github.com/Mahesharunaladi/Java/tree/master/1882-process-tasks-using-servers) |
 | [2029-stone-game-ix](https://github.com/Mahesharunaladi/Java/tree/master/2029-stone-game-ix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mahesharunaladi/Java/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Mahesharunaladi/Java/tree/master/2097-valid-arrangement-of-pairs) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/Mahesharunaladi/Java/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2126-destroying-asteroids](https://github.com/Mahesharunaladi/Java/tree/master/2126-destroying-asteroids) |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/Mahesharunaladi/Java/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
@@ -609,6 +610,7 @@
 | [1267-count-servers-that-communicate](https://github.com/Mahesharunaladi/Java/tree/master/1267-count-servers-that-communicate) |
 | [1306-jump-game-iii](https://github.com/Mahesharunaladi/Java/tree/master/1306-jump-game-iii) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Mahesharunaladi/Java/tree/master/1559-detect-cycles-in-2d-grid) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Mahesharunaladi/Java/tree/master/2097-valid-arrangement-of-pairs) |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/Mahesharunaladi/Java/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Mahesharunaladi/Java/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Mahesharunaladi/Java/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -940,6 +942,7 @@
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Mahesharunaladi/Java/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1615-maximal-network-rank](https://github.com/Mahesharunaladi/Java/tree/master/1615-maximal-network-rank) |
 | [2076-process-restricted-friend-requests](https://github.com/Mahesharunaladi/Java/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Mahesharunaladi/Java/tree/master/2097-valid-arrangement-of-pairs) |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/Mahesharunaladi/Java/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Mahesharunaladi/Java/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3620-network-recovery-pathways](https://github.com/Mahesharunaladi/Java/tree/master/3620-network-recovery-pathways) |
@@ -1145,4 +1148,16 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mahesharunaladi/Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Mahesharunaladi/Java/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Mahesharunaladi/Java/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Mahesharunaladi/Java/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
