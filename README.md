@@ -148,6 +148,7 @@
 | [3864-minimum-cost-to-partition-a-binary-string](https://github.com/Mahesharunaladi/Java/tree/master/3864-minimum-cost-to-partition-a-binary-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mahesharunaladi/Java/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Mahesharunaladi/Java/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/Mahesharunaladi/Java/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
@@ -825,6 +826,7 @@
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Mahesharunaladi/Java/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mahesharunaladi/Java/tree/master/3884-first-matching-character-from-both-ends) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Mahesharunaladi/Java/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
+| [3983-subsequence-after-one-replacement](https://github.com/Mahesharunaladi/Java/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
