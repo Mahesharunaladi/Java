@@ -58,6 +58,7 @@
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Mahesharunaladi/Java/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3648-minimum-sensors-to-cover-grid](https://github.com/Mahesharunaladi/Java/tree/master/3648-minimum-sensors-to-cover-grid) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Mahesharunaladi/Java/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mahesharunaladi/Java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3733-minimum-time-to-complete-all-deliveries](https://github.com/Mahesharunaladi/Java/tree/master/3733-minimum-time-to-complete-all-deliveries) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Mahesharunaladi/Java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Mahesharunaladi/Java/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -262,6 +263,7 @@
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Mahesharunaladi/Java/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3724-minimum-operations-to-transform-array](https://github.com/Mahesharunaladi/Java/tree/master/3724-minimum-operations-to-transform-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Mahesharunaladi/Java/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mahesharunaladi/Java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Mahesharunaladi/Java/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Mahesharunaladi/Java/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Mahesharunaladi/Java/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -422,6 +424,7 @@
 | [3724-minimum-operations-to-transform-array](https://github.com/Mahesharunaladi/Java/tree/master/3724-minimum-operations-to-transform-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Mahesharunaladi/Java/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Mahesharunaladi/Java/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mahesharunaladi/Java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Mahesharunaladi/Java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Mahesharunaladi/Java/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Mahesharunaladi/Java/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -553,6 +556,7 @@
 | [3695-maximize-alternating-sum-using-swaps](https://github.com/Mahesharunaladi/Java/tree/master/3695-maximize-alternating-sum-using-swaps) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Mahesharunaladi/Java/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Mahesharunaladi/Java/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mahesharunaladi/Java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3886-sum-of-sortable-integers](https://github.com/Mahesharunaladi/Java/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Mahesharunaladi/Java/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/Mahesharunaladi/Java/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
