@@ -1,19 +1,22 @@
 class Solution {
-       public int longestSubarray(int[] A) {
-        int n = A.length;
-        int[] left = new int[n], right = new int[n];
+    public int longestSubarray(int[] nums) {
+        int n = nums.length;
+        int[] left = new int[n], right = new int[n]; 
         Arrays.fill(left, 1);
         Arrays.fill(right, 1);
         for (int i = 1; i < n; i++)
-            if (A[i - 1] <= A[i])
+            if (nums[i - 1] <= nums[i])
                 left[i] = left[i - 1] + 1;
         for (int i = n - 2; i >= 0; i--)
-            if (A[i] <= A[i + 1])
+            if (nums[i] <= nums[i + 1])
                 right[i] = right[i + 1] + 1;
-        int res = Math.min(n, Arrays.stream(left).max().getAsInt() + 1);
+
+
+        int ans = Math.min(Arrays.stream(left).max().getAsInt() + 1, n);  
         for (int i = 1; i < n - 1; i++)
-            if (A[i - 1] <= A[i + 1])
-                res = Math.max(res, left[i - 1] + 1 + right[i + 1]);
-        return res;
+            if (nums[i - 1] <= nums[i + 1]) 
+                ans = Math.max(ans, left[i - 1] + 1 + right[i + 1]);
+
+        return ans;
     }
 }
