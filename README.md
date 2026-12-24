@@ -15,6 +15,7 @@
 | [0189-rotate-array](https://github.com/Mahesharunaladi/Java/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/Mahesharunaladi/Java/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Mahesharunaladi/Java/tree/master/0264-ugly-number-ii) |
+| [0319-bulb-switcher](https://github.com/Mahesharunaladi/Java/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/Mahesharunaladi/Java/tree/master/0368-largest-divisible-subset) |
 | [0371-sum-of-two-integers](https://github.com/Mahesharunaladi/Java/tree/master/0371-sum-of-two-integers) |
 | [0400-nth-digit](https://github.com/Mahesharunaladi/Java/tree/master/0400-nth-digit) |
@@ -1215,4 +1216,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Mahesharunaladi/Java/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Mahesharunaladi/Java/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
