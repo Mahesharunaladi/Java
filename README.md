@@ -23,6 +23,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Mahesharunaladi/Java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mahesharunaladi/Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/Mahesharunaladi/Java/tree/master/0507-perfect-number) |
+| [0672-bulb-switcher-ii](https://github.com/Mahesharunaladi/Java/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Mahesharunaladi/Java/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/Mahesharunaladi/Java/tree/master/1201-ugly-number-iii) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/Mahesharunaladi/Java/tree/master/1232-check-if-it-is-a-straight-line) |
@@ -642,6 +643,7 @@
 | ------- |
 | [0337-house-robber-iii](https://github.com/Mahesharunaladi/Java/tree/master/0337-house-robber-iii) |
 | [0463-island-perimeter](https://github.com/Mahesharunaladi/Java/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/Mahesharunaladi/Java/tree/master/0672-bulb-switcher-ii) |
 | [0897-increasing-order-search-tree](https://github.com/Mahesharunaladi/Java/tree/master/0897-increasing-order-search-tree) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/Mahesharunaladi/Java/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Mahesharunaladi/Java/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
@@ -666,6 +668,7 @@
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Mahesharunaladi/Java/tree/master/0301-remove-invalid-parentheses) |
 | [0463-island-perimeter](https://github.com/Mahesharunaladi/Java/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/Mahesharunaladi/Java/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/Mahesharunaladi/Java/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Mahesharunaladi/Java/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mahesharunaladi/Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -962,6 +965,7 @@
 | [0089-gray-code](https://github.com/Mahesharunaladi/Java/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Mahesharunaladi/Java/tree/master/0090-subsets-ii) |
 | [0371-sum-of-two-integers](https://github.com/Mahesharunaladi/Java/tree/master/0371-sum-of-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/Mahesharunaladi/Java/tree/master/0672-bulb-switcher-ii) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/Mahesharunaladi/Java/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1386-cinema-seat-allocation](https://github.com/Mahesharunaladi/Java/tree/master/1386-cinema-seat-allocation) |
 | [1617-count-subtrees-with-max-distance-between-cities](https://github.com/Mahesharunaladi/Java/tree/master/1617-count-subtrees-with-max-distance-between-cities) |
