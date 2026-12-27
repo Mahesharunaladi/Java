@@ -69,6 +69,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/Mahesharunaladi/Java/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Mahesharunaladi/Java/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/Mahesharunaladi/Java/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/Mahesharunaladi/Java/tree/master/3894-traffic-signal-color) |
 | [3971-maximum-total-value](https://github.com/Mahesharunaladi/Java/tree/master/3971-maximum-total-value) |
 | [4002-count-valid-sequences](https://github.com/Mahesharunaladi/Java/tree/master/4002-count-valid-sequences) |
 ## String
@@ -154,6 +155,7 @@
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Mahesharunaladi/Java/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3864-minimum-cost-to-partition-a-binary-string](https://github.com/Mahesharunaladi/Java/tree/master/3864-minimum-cost-to-partition-a-binary-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mahesharunaladi/Java/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Mahesharunaladi/Java/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Mahesharunaladi/Java/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Mahesharunaladi/Java/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
@@ -172,6 +174,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/Mahesharunaladi/Java/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mahesharunaladi/Java/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Mahesharunaladi/Java/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Mahesharunaladi/Java/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
